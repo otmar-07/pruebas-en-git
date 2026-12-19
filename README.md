@@ -57,6 +57,17 @@ Comandos para enlazar el repositorio local con GitHub y subir los commits.
 - `git push -u origin main` -- sube la rama `main` y deja configurado el remoto.
 - `git push` -- sube los commits nuevos al remoto.
 
+### 05 · Ramas
+
+Una rama es un puntero movible a un commit, permite trabajar en paralelo sin afectar `main`.
+
+- `git branch` -- lista las ramas locales e indica en cuál estás.
+- `git switch -c nombre` -- crea una rama y se cambia a ella.
+- `git switch nombre` -- cambia a una rama existente.
+- `git merge rama` -- fusiona la rama indicada en la rama actual.
+- `git branch -d rama` -- borra una rama ya fusionada.
+- `git log --oneline --graph --all --decorate` -- muestra el historial con todas las ramas.
+
 ## Configuración y paginador
 
 Cuando la salida de un comando de Git es más larga que la pantalla, Git la muestra en un paginador (`less`). Se reconoce porque aparece `(END)` al final y espera una tecla antes de volver al prompt.
